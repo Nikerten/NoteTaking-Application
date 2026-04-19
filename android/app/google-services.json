@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "404268972650",
+    "project_id": "notetaking-app-8ab0a",
+    "storage_bucket": "notetaking-app-8ab0a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:404268972650:android:a4bc1b39957cd28b6ae813",
+        "android_client_info": {
+          "package_name": "com.notetaking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9uUJ8Q2pFVZ-mtKNHPWDPnLqzphM1FnE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
